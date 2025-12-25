@@ -22,7 +22,7 @@ export function Navbar() {
         initial={{ y: -100, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.8, ease: "easeOut" }}
-        className="fixed top-0 left-0 right-0 z-50 px-4 py-3 md:px-6 md:py-6 flex items-center justify-between max-w-7xl mx-auto w-full backdrop-blur-md bg-background/50 md:bg-transparent"
+        className="fixed top-0 left-0 right-0 z-50 px-6 py-6 flex items-center justify-between max-w-7xl mx-auto w-full backdrop-blur-md bg-background/50 md:bg-transparent"
       >
         <div className="flex items-center gap-8">
           <Link href="/">
