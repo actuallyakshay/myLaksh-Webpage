@@ -46,11 +46,11 @@ export function Navbar() {
           </div>
         </div>
 
-        <div className="flex items-center gap-4">
-          <a href={googleFormUrl} target="_blank" rel="noopener noreferrer" className="hidden md:block">
+        <div className="flex items-center gap-3 md:gap-4">
+          <a href={googleFormUrl} target="_blank" rel="noopener noreferrer">
             <Button 
               variant="outline" 
-              className="border-white/20 hover:bg-white/10 hover:text-white text-white/90 rounded-full px-6 transition-all duration-300 backdrop-blur-md cursor-pointer"
+              className="border-white/20 hover:bg-white/10 hover:text-white text-white/90 rounded-full px-4 md:px-6 h-9 md:h-10 text-xs md:text-sm transition-all duration-300 backdrop-blur-md cursor-pointer"
             >
               Join Waitlist
             </Button>
@@ -59,7 +59,7 @@ export function Navbar() {
           {/* Mobile Menu Toggle */}
           <button 
             onClick={() => setIsOpen(!isOpen)} 
-            className="md:hidden text-white p-2"
+            className="md:hidden text-white p-1"
             aria-label="Toggle menu"
           >
             {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
