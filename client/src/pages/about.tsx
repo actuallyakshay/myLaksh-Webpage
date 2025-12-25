@@ -42,7 +42,7 @@ export default function About() {
               </div>
               <h3 className="text-2xl font-bold font-heading mb-4 text-white">The IITian Core</h3>
               <p className="text-muted-foreground leading-relaxed">
-                Our founders and lead engineers are alumni of IIT Bombay, IIT Delhi, and AIIMS. We've cracked the exams you are preparing for. We know the pressure, the pitfalls, and the exact mindset needed to win.
+                Our founders and lead engineers are alumni of IIT Kanpur and IIT Delhi. We've cracked the exams you are preparing for. We know the pressure, the pitfalls, and the exact mindset needed to win.
               </p>
             </motion.div>
 
