@@ -1,0 +1,53 @@
+**Role:** You are a Senior Frontend Engineer and UI/UX Designer.
+
+**Task:** Build a high-converting, animated Waitlist Landing Page for "MyLaksh," an AI Tutor for JEE/NEET aspirants.
+
+**Tech Stack:**
+- React (Vite)
+- Tailwind CSS (for styling)
+- Framer Motion (CRITICAL: for smooth animations and the "breathing" orb effect)
+- Lucide React (for icons)
+
+**Design System ("Futuristic Warmth"):**
+- **Background:** Deep Charcoal/Black (#0a0a0a) - Dark Mode only.
+- **Primary Accent:** Neon Blue (Tech/Intellect).
+- **Secondary Accent:** Warm Amber (Empathy/Support).
+- **Typography:** 'Inter' for body, 'Space Grotesk' or similar for headers.
+- **Vibe:** Clean, modern, supportive, slight "Cyberpunk meet Classroom" feel.
+
+**Page Structure & Content:**
+
+1.  **Navbar:**
+    - Logo text: "MyLaksh" (Bold, white).
+    - Right side: "Join Waitlist" button (Outline style).
+
+2.  **Hero Section (Center Aligned):**
+    - **Animation:** A central, glowing orb (div with blur and pulse animation) behind the text.
+    - **H1:** "JEE/NEET is hard. You don't have to do it alone."
+    - **Subtext:** "Stop rote memorizing. Meet India’s first AI Senior that builds intuition, talks like a friend, and guides you like a Topper."
+    - **Input Form:** An email input field + "Get Early Access" button (Gradient Blue/Amber).
+
+3.  **The Problem Section (Grid of 3 Cards):**
+    - Title: "Why 99% of effort goes to waste"
+    - Card 1: "The Doubt Void" - You study late. You get stuck. Google gives generic answers.
+    - Card 2: "The Trap Questions" - You solve easy sums but fail at tricky ones.
+    - Card 3: "Robot Teachers" - Apps give answers, but don't fix your root concepts.
+    - *Style:* Glassmorphism effect (semi-transparent dark gray cards with subtle borders).
+
+4.  **The Solution (The "Sentiment Orb"):**
+    - Split layout (Text Left, Visual Right).
+    - **Text:** "MyLaksh understands your mood. Frustrated? It calms you down. Confused? It breaks it down."
+    - **Visual:** A CSS/Framer Motion animation of a "Breathing Orb" that changes colors slowly.
+
+5.  **Footer:**
+    - Simple text: "Made with ❤️ in Gurugram for India's Future Engineers."
+    - Social links placeholders.
+
+**Functionality:**
+- The Email Form should simply `console.log` the email on submit for now (I will connect backend later).
+- Ensure the site is fully responsive (Mobile first).
+
+**Detailed Instructions:**
+- Use Framer Motion to fade elements in as the user scrolls.
+- Make the "Get Early Access" button glow on hover.
+- Ensure high contrast for readability.
