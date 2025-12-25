@@ -22,7 +22,7 @@ export function Hero() {
   }, []);
 
   return (
-    <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden px-6 pt-32">
+    <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden px-6 pt-20">
       {/* Ambient Background Effects */}
       <div className="absolute inset-0 z-0 pointer-events-none">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/20 rounded-full blur-[120px] animate-pulse" />
@@ -35,7 +35,7 @@ export function Hero() {
           initial={{ scale: 0.8, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
           transition={{ duration: 1.5, ease: "easeOut" }}
-          className="relative mb-8 flex flex-col items-center gap-6 mt-10"
+          className="relative mb-8 flex flex-col items-center gap-6"
         >
           <div className="h-10 flex items-center justify-center">
             <AnimatePresence mode="wait">
