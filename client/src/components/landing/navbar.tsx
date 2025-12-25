@@ -5,6 +5,7 @@ import { cn } from "@/lib/utils";
 
 export function Navbar() {
   const [location] = useLocation();
+  const googleFormUrl = "https://docs.google.com/forms/d/e/1FAIpQLSfhR1fWz4gyVfdHgWj1IVjkbF_vqVy8Vks3dbwm7LAK0KP12w/viewform?usp=publish-editor";
 
   const links = [
     { href: "/", label: "Home" },
@@ -41,12 +42,14 @@ export function Navbar() {
       </div>
 
       <div className="flex items-center gap-4">
-        <Button 
-          variant="outline" 
-          className="border-white/20 hover:bg-white/10 hover:text-white text-white/90 rounded-full px-6 transition-all duration-300 backdrop-blur-md"
-        >
-          Join Waitlist
-        </Button>
+        <a href={googleFormUrl} target="_blank" rel="noopener noreferrer">
+          <Button 
+            variant="outline" 
+            className="border-white/20 hover:bg-white/10 hover:text-white text-white/90 rounded-full px-6 transition-all duration-300 backdrop-blur-md cursor-pointer"
+          >
+            Join Waitlist
+          </Button>
+        </a>
       </div>
     </motion.nav>
   );

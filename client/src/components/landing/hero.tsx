@@ -1,17 +1,9 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { useState } from "react";
 import { Sparkles, Users } from "lucide-react";
 
 export function Hero() {
-  const [email, setEmail] = useState("");
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    console.log("Joined waitlist:", email);
-    setEmail("");
-  };
+  const googleFormUrl = "https://docs.google.com/forms/d/e/1FAIpQLSfhR1fWz4gyVfdHgWj1IVjkbF_vqVy8Vks3dbwm7LAK0KP12w/viewform?usp=publish-editor";
 
   return (
     <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden px-6 pt-20">
@@ -74,27 +66,15 @@ export function Hero() {
             initial={{ y: 20, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ delay: 0.6, duration: 0.8 }}
-            className="w-full flex flex-col items-center gap-4"
+            className="w-full flex flex-col items-center gap-4 mt-8"
         >
-            <form 
-            onSubmit={handleSubmit}
-            className="flex flex-col sm:flex-row gap-4 w-full max-w-md mt-4"
-            >
-            <Input 
-                type="email" 
-                placeholder="Enter your email" 
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                className="bg-white/5 border-white/10 text-white placeholder:text-white/40 h-12 rounded-full px-6 focus:ring-primary focus:border-primary"
-                required
-            />
-            <Button 
-                type="submit" 
-                className="h-12 rounded-full px-8 bg-gradient-to-r from-primary to-secondary hover:opacity-90 transition-all duration-300 text-white font-medium shadow-[0_0_20px_rgba(59,130,246,0.4)] hover:shadow-[0_0_40px_rgba(59,130,246,0.6)] cursor-pointer"
-            >
-                Get Early Access
-            </Button>
-            </form>
+            <a href={googleFormUrl} target="_blank" rel="noopener noreferrer">
+              <Button 
+                  className="h-14 rounded-full px-10 text-lg bg-gradient-to-r from-primary to-secondary hover:opacity-90 transition-all duration-300 text-white font-medium shadow-[0_0_20px_rgba(59,130,246,0.4)] hover:shadow-[0_0_40px_rgba(59,130,246,0.6)] cursor-pointer"
+              >
+                  Get Early Access
+              </Button>
+            </a>
 
             <div className="flex items-center gap-2 text-sm text-muted-foreground mt-2">
                 <Users className="w-4 h-4 text-primary" />
