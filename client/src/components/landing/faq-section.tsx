@@ -8,28 +8,28 @@ import {
 
 const faqs = [
   {
-    question: "Is this just another ChatGPT wrapper?",
-    answer: "No. Standard AI models are built to be 'correct'. MyLaksh is built to be 'connected'. We use a proprietary Knowledge Graph to perform Root Cause Analysis—meaning if you fail in Electrostatics, we know it might be because your Vector Calculus is weak, and we fix that first."
+    question: "How is MyLaksh different from other doubt-solving apps?",
+    answer: "Unlike standard doubt-solving apps that just give you an answer, MyLaksh acts as your personal AI mentor. It uses a unique 'Sentiment Orb' to detect if you are stressed or confused and explains concepts in Hinglish (Hindi + English), just like a senior from IIT or AIIMS would."
   },
   {
-    question: "Does it actually understand 'Hinglish'?",
-    answer: "Yes, fully. The 'Bhaiya' tone is fine-tuned to speak your natural language. It avoids corporate jargon and uses encouraging nudges like 'Arre champ', 'Yahan galti hoti hai', and 'Trust me' to build psychological safety."
+    question: "Can MyLaksh help me with JEE Mains and NEET preparation?",
+    answer: "Yes. MyLaksh is trained specifically on the JEE Mains, JEE Advanced, and NEET syllabus. It covers Physics, Chemistry, Mathematics, and Biology, helping you identify conceptual gaps and clear backlogs effectively."
   },
   {
-    question: "What is the 'Sentiment Orb'?",
-    answer: "MyLaksh doesn't just process queries; it processes mood. If you're typing frantically or seem frustrated, the Orb shifts color (e.g., to a calming Amber) and the AI switches to empathetic reassurance ('Relax, deep breath') before teaching."
+    question: "Is this a free AI tutor for JEE?",
+    answer: "We are currently in the Early Access phase. By joining the waitlist, you get a chance to become a Founding Member and access India's most advanced AI for education before the public launch."
+  },
+  {
+    question: "Does it work for Class 11 and Class 12 students?",
+    answer: "Absolutely. Whether you are in Class 11 struggling with mechanics, or a Class 12 student revising for boards and competitive exams, MyLaksh adapts the difficulty level to your needs."
   },
   {
     question: "How does the '14-Card Micro-Module' work?",
     answer: "We respect your time. Instead of boring 2-hour lectures, we break concepts into 14 swipeable cards. Cards 1-3 build intuition, 4-8 take you through the 'Trap Zone' of common misconceptions, and 9-14 are Rank Deciders. Mastery in 45 minutes."
   },
   {
-    question: "Is this for JEE or NEET?",
-    answer: "Both. MyLaksh's Diagnostic Brain is trained on the entire syllabus for both streams. Whether it's Biology rote memorization or complex Physics numericals, we've got you covered."
-  },
-  {
-    question: "Will it solve my specific homework questions?",
-    answer: "Yes, but not like a typical solver app. It won't just dump the answer. It acts like a senior sitting next to you—guiding you hint by hint, explaining the 'why', and ensuring you never make that mistake again."
+    question: "Is this just another ChatGPT wrapper?",
+    answer: "No. Standard AI models are built to be 'correct'. MyLaksh is built to be 'connected'. We use a proprietary Knowledge Graph to perform Root Cause Analysis—meaning if you fail in Electrostatics, we know it might be because your Vector Calculus is weak, and we fix that first."
   }
 ];
 
