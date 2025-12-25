@@ -1,21 +1,21 @@
 import { motion } from "framer-motion";
-import { BrainCircuit, Target, BookOpen } from "lucide-react";
+import { BrainCircuit, AlertTriangle, BookOpen } from "lucide-react";
 
 const cards = [
   {
     icon: BrainCircuit,
     title: "The Doubt Void",
-    description: "You study late. You get stuck. Google gives generic answers. We give you instant, personalized clarity."
+    description: "You study at 11 PM. You get stuck. You google it. You get a generic video. You still don't understand why."
   },
   {
-    icon: Target,
+    icon: AlertTriangle,
     title: "The Trap Questions",
-    description: "You solve easy sums but fail at tricky ones. We identify your conceptual gaps before the exam does."
+    description: "You solve easy questions and feel happy. Exam day comes, and tricky questions crush you."
   },
   {
     icon: BookOpen,
     title: "Robot Teachers",
-    description: "Apps give answers, but don't fix your root concepts. MyLaksh explains 'why', not just 'what'."
+    description: "Apps give answers. They don't tell you that your Calculus is weak, which is why you can't solve Physics."
   }
 ];
 
@@ -30,7 +30,7 @@ export function ProblemSection() {
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
-          <h2 className="text-3xl md:text-5xl font-bold font-heading mb-4 text-white">Why 99% of effort goes to waste</h2>
+          <h2 className="text-3xl md:text-5xl font-bold font-heading mb-4 text-white">Why does 99% of effort go to waste?</h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
             The traditional way involves struggle. The new way involves strategy.
           </p>

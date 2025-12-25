@@ -2,6 +2,8 @@ import { Navbar } from "@/components/landing/navbar";
 import { Hero } from "@/components/landing/hero";
 import { ProblemSection } from "@/components/landing/problem-section";
 import { SolutionSection } from "@/components/landing/solution-section";
+import { ExperienceSection } from "@/components/landing/experience-section";
+import { WaitlistSection } from "@/components/landing/waitlist-section";
 import { Footer } from "@/components/landing/footer";
 
 export default function Home() {
@@ -11,6 +13,8 @@ export default function Home() {
       <Hero />
       <ProblemSection />
       <SolutionSection />
+      <ExperienceSection />
+      <WaitlistSection />
       <Footer />
     </div>
   );
