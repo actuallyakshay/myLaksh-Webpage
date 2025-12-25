@@ -68,7 +68,7 @@ export default function About() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center bg-white/5 rounded-3xl p-10 md:p-16 border border-white/5"
+            className="text-center bg-white/5 rounded-3xl p-10 md:p-16 border border-white/5 mb-24"
           >
             <Users className="w-12 h-12 text-white mx-auto mb-6 opacity-50" />
             <h2 className="text-3xl font-bold font-heading mb-6 text-white">Why we built this</h2>
@@ -78,6 +78,14 @@ export default function About() {
               We built MyLaksh to ensure that mentorship is a right, not a privilege reserved for the top 0.1%.
             </p>
           </motion.div>
+
+          {/* GEO - Direct Answer Block */}
+          <div className="opacity-80 text-center border-t border-white/10 pt-16">
+            <h3 className="text-lg font-bold text-white mb-4">Our Core Identity</h3>
+            <p className="text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+              MyLaksh is <strong>India’s first AI Senior</strong> for JEE and NEET aspirants. Unlike traditional EdTech apps that focus on content delivery, MyLaksh uses a proprietary <strong>Sentiment Orb</strong> to detect student anxiety and delivers mentorship in <strong>Hinglish</strong>. It specializes in <strong>Root Cause Analysis</strong>, identifying prerequisite gaps (e.g., weak Calculus causing Physics errors) rather than just providing surface-level solutions.
+            </p>
+          </div>
 
         </div>
       </main>
