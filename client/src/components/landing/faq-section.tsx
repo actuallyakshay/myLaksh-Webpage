@@ -35,14 +35,14 @@ const faqs = [
 
 export function FAQSection() {
   return (
-    <section className="py-24 px-6 relative z-10 bg-black/20">
+    <section className="py-12 md:py-24 px-6 relative z-10 bg-black/20">
       <div className="max-w-3xl mx-auto">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
-          className="text-center mb-16"
+          className="text-center mb-10 md:mb-16"
         >
           <h2 className="text-3xl md:text-5xl font-bold font-heading mb-4 text-white">Common Questions</h2>
           <p className="text-muted-foreground text-lg">

@@ -3,24 +3,24 @@ import { Zap, Activity, Layers } from "lucide-react";
 
 export function SolutionSection() {
   return (
-    <section className="py-24 px-6 relative overflow-hidden">
+    <section className="py-12 md:py-24 px-6 relative overflow-hidden">
       <div className="max-w-7xl mx-auto">
         <motion.div 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
-            className="text-center mb-24"
+            className="text-center mb-12 md:mb-24"
         >
             <h2 className="text-4xl md:text-6xl font-bold font-heading mb-6 leading-tight">
             Not just a Bot. <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">A Mentor.</span>
             </h2>
         </motion.div>
 
-        <div className="space-y-32">
+        <div className="space-y-16 md:space-y-32">
             
             {/* Feature 1: Sentiment Orb */}
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 md:gap-16 items-center">
                 <motion.div 
                 initial={{ opacity: 0, x: -50 }}
                 whileInView={{ opacity: 1, x: 0 }}
@@ -74,7 +74,7 @@ export function SolutionSection() {
             </div>
 
             {/* Feature 2: Diagnostic Brain */}
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 md:gap-16 items-center">
                 <div className="relative flex items-center justify-center min-h-[300px] glass-card rounded-2xl p-8 border border-white/10">
                     <div className="flex flex-col items-center gap-4 w-full">
                         <div className="flex items-center justify-between w-full max-w-sm">
@@ -119,7 +119,7 @@ export function SolutionSection() {
             </div>
 
             {/* Feature 3: Micro-Modules */}
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 md:gap-16 items-center">
                 <motion.div 
                 initial={{ opacity: 0, x: -50 }}
                 whileInView={{ opacity: 1, x: 0 }}

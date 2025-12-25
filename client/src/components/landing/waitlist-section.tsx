@@ -6,7 +6,7 @@ export function WaitlistSection() {
   const googleFormUrl = "https://docs.google.com/forms/d/e/1FAIpQLSfhR1fWz4gyVfdHgWj1IVjkbF_vqVy8Vks3dbwm7LAK0KP12w/viewform?usp=publish-editor";
 
   return (
-    <section className="py-24 px-6 relative z-10">
+    <section className="py-12 md:py-24 px-6 relative z-10">
       <div className="max-w-3xl mx-auto glass-card rounded-3xl p-8 md:p-16 text-center border border-white/10 shadow-[0_0_50px_rgba(0,0,0,0.5)] bg-gradient-to-b from-zinc-900/80 to-black/80">
         
         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-400 mb-8">
