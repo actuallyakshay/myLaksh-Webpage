@@ -1,21 +1,43 @@
-import { Link } from "wouter";
+import { Link, useLocation } from "wouter";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 
 export function Navbar() {
+  const [location] = useLocation();
+
+  const links = [
+    { href: "/", label: "Home" },
+    { href: "/about", label: "About" },
+    { href: "/info", label: "Info" },
+  ];
+
   return (
     <motion.nav 
       initial={{ y: -100, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.8, ease: "easeOut" }}
-      className="fixed top-0 left-0 right-0 z-50 px-6 py-6 flex items-center justify-between max-w-7xl mx-auto w-full backdrop-blur-sm bg-background/50 md:bg-transparent"
+      className="fixed top-0 left-0 right-0 z-50 px-6 py-6 flex items-center justify-between max-w-7xl mx-auto w-full backdrop-blur-md bg-background/50 md:bg-transparent"
     >
-      <div className="flex items-center gap-2">
+      <div className="flex items-center gap-8">
         <Link href="/">
-          <span className="font-heading font-bold text-2xl text-white tracking-tight cursor-pointer">
+          <span className="font-heading font-bold text-2xl text-white tracking-tight cursor-pointer hover:text-primary transition-colors duration-300">
             MyLaksh
           </span>
         </Link>
+
+        <div className="hidden md:flex items-center gap-6">
+          {links.map((link) => (
+            <Link key={link.href} href={link.href}>
+              <span className={cn(
+                "text-sm font-medium cursor-pointer transition-colors duration-300",
+                location === link.href ? "text-primary" : "text-muted-foreground hover:text-white"
+              )}>
+                {link.label}
+              </span>
+            </Link>
+          ))}
+        </div>
       </div>
 
       <div className="flex items-center gap-4">
