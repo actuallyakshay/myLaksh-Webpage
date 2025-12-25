@@ -1,12 +1,28 @@
-import { motion } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Sparkles, Users } from "lucide-react";
+import { useState, useEffect } from "react";
+
+const ROTATING_TEXTS = [
+  "A brain trained on 10,000+ JEE Advanced questions",
+  "Diagnoses your conceptual gaps in seconds",
+  "Learns your study pattern to predict your score",
+  "24/7 Doubt solving in Hinglish"
+];
 
 export function Hero() {
   const googleFormUrl = "https://docs.google.com/forms/d/e/1FAIpQLSfhR1fWz4gyVfdHgWj1IVjkbF_vqVy8Vks3dbwm7LAK0KP12w/viewform?usp=publish-editor";
+  const [index, setIndex] = useState(0);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setIndex((prev) => (prev + 1) % ROTATING_TEXTS.length);
+    }, 4000);
+    return () => clearInterval(timer);
+  }, []);
 
   return (
-    <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden px-6 pt-20">
+    <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden px-6 pt-32">
       {/* Ambient Background Effects */}
       <div className="absolute inset-0 z-0 pointer-events-none">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/20 rounded-full blur-[120px] animate-pulse" />
@@ -19,11 +35,22 @@ export function Hero() {
           initial={{ scale: 0.8, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
           transition={{ duration: 1.5, ease: "easeOut" }}
-          className="relative mb-8 flex flex-col items-center gap-6"
+          className="relative mb-8 flex flex-col items-center gap-6 mt-10"
         >
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-sm font-medium backdrop-blur-md">
-            <Sparkles className="w-4 h-4" />
-            <span>A brain trained on 10,000+ JEE Advanced questions</span>
+          <div className="h-10 flex items-center justify-center">
+            <AnimatePresence mode="wait">
+              <motion.div 
+                key={index}
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -20 }}
+                transition={{ duration: 0.5 }}
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-sm font-medium backdrop-blur-md"
+              >
+                <Sparkles className="w-4 h-4" />
+                <span>{ROTATING_TEXTS[index]}</span>
+              </motion.div>
+            </AnimatePresence>
           </div>
 
           <div className="relative">
