@@ -111,7 +111,8 @@ export function SolutionSection() {
                         Stuck in Physics? MyLaksh knows it's actually your Math that needs fixing.
                         </p>
                         <p>
-                        It doesn't just solve the problem for you; it identifies the conceptual leak and plugs it.
+                        It's not just an algorithm. It's a <strong>brain trained on 10,000+ JEE Advanced questions</strong>.
+                        It identifies the conceptual leak and plugs it instantly.
                         </p>
                     </div>
                 </motion.div>

@@ -19,23 +19,30 @@ export function Hero() {
           initial={{ scale: 0.8, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
           transition={{ duration: 1.5, ease: "easeOut" }}
-          className="relative mb-8"
+          className="relative mb-8 flex flex-col items-center gap-6"
         >
-          <motion.div 
-            animate={{ 
-              scale: [1, 1.1, 1],
-              opacity: [0.5, 0.8, 0.5],
-              boxShadow: [
-                "0 0 40px 10px rgba(59, 130, 246, 0.3)",
-                "0 0 80px 20px rgba(59, 130, 246, 0.5)",
-                "0 0 40px 10px rgba(59, 130, 246, 0.3)"
-              ]
-            }}
-            transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-            className="w-32 h-32 rounded-full bg-gradient-to-br from-primary to-blue-600 blur-sm"
-          />
-          <div className="absolute inset-0 flex items-center justify-center">
-            <Sparkles className="text-white w-12 h-12 opacity-80" />
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-sm font-medium backdrop-blur-md">
+            <Sparkles className="w-4 h-4" />
+            <span>A brain trained on 10,000+ JEE Advanced questions</span>
+          </div>
+
+          <div className="relative">
+            <motion.div 
+              animate={{ 
+                scale: [1, 1.1, 1],
+                opacity: [0.5, 0.8, 0.5],
+                boxShadow: [
+                  "0 0 40px 10px rgba(59, 130, 246, 0.3)",
+                  "0 0 80px 20px rgba(59, 130, 246, 0.5)",
+                  "0 0 40px 10px rgba(59, 130, 246, 0.3)"
+                ]
+              }}
+              transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+              className="w-32 h-32 rounded-full bg-gradient-to-br from-primary to-blue-600 blur-sm"
+            />
+            <div className="absolute inset-0 flex items-center justify-center">
+              <Sparkles className="text-white w-12 h-12 opacity-80" />
+            </div>
           </div>
         </motion.div>
 
