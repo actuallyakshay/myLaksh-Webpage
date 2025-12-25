@@ -22,20 +22,20 @@ export function Hero() {
   }, []);
 
   return (
-    <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden px-6 pt-20">
+    <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden px-6 pt-24">
       {/* Ambient Background Effects */}
       <div className="absolute inset-0 z-0 pointer-events-none">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/20 rounded-full blur-[120px] animate-pulse" />
         <div className="absolute top-1/4 right-1/4 w-[300px] h-[300px] bg-secondary/10 rounded-full blur-[100px]" />
       </div>
 
-      <div className="relative z-10 max-w-4xl mx-auto text-center flex flex-col items-center gap-8">
+      <div className="relative z-10 max-w-4xl mx-auto text-center flex flex-col items-center gap-6">
         {/* Breathing Orb Animation */}
         <motion.div
           initial={{ scale: 0.8, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
           transition={{ duration: 1.5, ease: "easeOut" }}
-          className="relative mb-8 flex flex-col items-center gap-6"
+          className="relative mb-4 flex flex-col items-center gap-4"
         >
           <div className="h-10 flex items-center justify-center">
             <AnimatePresence mode="wait">
@@ -100,7 +100,7 @@ export function Hero() {
             initial={{ y: 20, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ delay: 0.6, duration: 0.8 }}
-            className="w-full flex flex-col items-center gap-4 mt-8"
+            className="w-full flex flex-col items-center gap-4 mt-6"
         >
             <a href={googleFormUrl} target="_blank" rel="noopener noreferrer">
               <Button 
