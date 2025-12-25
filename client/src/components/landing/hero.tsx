@@ -77,7 +77,7 @@ export function Hero() {
           initial={{ y: 20, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           transition={{ delay: 0.2, duration: 0.8 }}
-          className="text-5xl md:text-7xl font-bold font-heading tracking-tight leading-[1.1]"
+          className="text-4xl md:text-6xl font-bold font-heading tracking-tight leading-[1.1]"
         >
           <span className="text-white">JEE/NEET is hard.</span>
           <br />
